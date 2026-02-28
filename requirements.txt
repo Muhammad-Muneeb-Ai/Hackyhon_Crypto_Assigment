@@ -1,0 +1,7 @@
+psycopg2-binary
+requests
+pandas
+streamlit
+plotly
+python-dotenv
+APScheduler
